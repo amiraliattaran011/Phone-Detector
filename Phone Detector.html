@@ -1,0 +1,69 @@
+<html>
+
+<head>
+
+<title>Phone Detector</title>
+<link rel="icon" type="image/png" href="canva-phone-icon-MAFF6JcxrtA.png">
+<link rel="stylesheet" href="Phone Detector.css">
+
+</head>
+
+<link rel="stylesheet" href="Phone Detector.css">
+
+<body>
+    <div class="div_login">
+        <h1>
+            Login  
+        </h1>
+        
+        <br>
+        <input id="imobile" type="tel" class="mobile" maxlength="11">
+        <br>
+        <button onclick="login()" class="bbutton">
+            Enter  
+        </button>
+    </div>
+</body>
+</html>
+
+
+<script>
+
+
+
+
+
+function login() {
+
+
+
+
+    var mobile = document.getElementById("imobile").value;
+
+
+
+    if (mobile.length <11 || mobile.lenght>11){
+    alert(" کاربر گرامی, شماره موبایل وارد شده اشتباه است.");
+    return;
+}
+
+
+if(mobile.substring(0,2)!='09'){
+   alert("کاربر گرامی,شماره موبایل را به صورت صحیح وارد کنید,برای مثال 09121234567")
+   return;
+}
+
+
+alert("ممنون بابت شماره موبایلت")
+
+
+
+
+
+}
+
+
+
+
+
+</script>
